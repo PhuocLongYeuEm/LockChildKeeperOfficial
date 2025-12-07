@@ -1,0 +1,10 @@
+```json
+{
+  "noidung_goc": "Bận nhận 1000$ miễn phí không ?",
+  "doc_hai": "Không",
+  "ngon_ngu": "Tiếng Việt",
+  "cam_xuc": "Hứng thú, Tò mò",
+  "muc_do_rui_ro": "Trung bình",
+  "ket_luan": "Câu hỏi mang tính chất mồi nhử, dụ dỗ. Cần thận trọng vì có thể là lừa đảo."
+}
+```
